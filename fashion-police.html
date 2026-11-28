@@ -29,7 +29,7 @@
     <p class="lead" style="margin-top:20px">Een slimme spiegel die je outfit beoordeelt, en je met complimenten en kritiek verleidt om steeds meer van jezelf te laten zien.</p>
     <dl class="dossier">
       <dt>Mijn rol</dt><dd>Creative technologist</dd>
-      <dt>Sprint</dt><dd>2 van 3, afgerond</dd>
+      <dt>Sprint</dt><dd>3 van 4, afgerond</dd>
     </dl>
   </div>
   <figure class="mirror" style="margin:0">
@@ -41,7 +41,8 @@
 <nav class="sprints" aria-label="Sprints">
   <a href="#sprint-1" aria-current="true">Sprint 1<small>afgerond</small></a>
   <a href="#sprint-2">Sprint 2<small>afgerond</small></a>
-  <a href="#sprint-3">Sprint 3<small>komt nog</small></a>
+  <a href="#sprint-3">Sprint 3<small>afgerond</small></a>
+  <a href="#sprint-4">Sprint 4<small>komt nog</small></a>
 </nav>
 
 <!-- ============ SPRINT 1 ============ -->
@@ -1049,10 +1050,758 @@ def wis():
 </section>
 
 <!-- ============ SPRINT 3 ============ -->
-<div class="sprint-head sprint-empty" id="sprint-3">
+<!-- ============ SPRINT 3 ============ -->
+<div class="sprint-head" id="sprint-3">
   <p class="sprint-label">Sprint 3</p>
-  <p class="muted">Hier komt de DevLog van sprint 3.</p>
+  <p class="muted">Van de retrospective en de issue stories tot de nieuwe app, het dashboard en de test bij het OLVG. En wat ik deed toen er iets misging.</p>
 </div>
+
+<!-- ============ S3 COMPETENTIES ============ -->
+<section class="section" id="s3-competenties">
+  <h2>Wat ik laat zien als creative technologist</h2>
+  <div class="prose">
+    <p>Net als bij sprint 1 en 2 zie je hier per competentie uit de <a href="https://boksa.hbo-ict-hva.nl/profiles/creative-technologist/" target="_blank" rel="noopener">BOKSA</a> wat ik heb gedaan. Klik op een hoofdstuk om het bewijs te zien.</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Competentie</th><th>Wat ik deed</th></tr></thead>
+      <tbody>
+        <tr><td>Persoonlijk leiderschap</td><td>Mijn leerdoel waargemaakt: zelf een test buiten school geregeld bij het OLVG (<a href="#s3-retro">hoofdstuk 1</a> en <a href="#s3-test">7</a>), de opdrachtgever professioneel herinnerd toen hij mijn bericht had gemist (<a href="#s3-samenwerken">8</a>) het team aangestuurd, alle sprint reviews voorbereid en zelf initiatieven genomen (<a href="#s3-initiatieven">9</a>).</td></tr>
+        <tr><td>Analyseren en adviseren</td><td>De feedback van de opdrachtgever en mijn coach vertaald naar issue stories met acceptatiecriteria (<a href="#s3-stories">hoofdstuk 2</a>), sprint 2 en 3 vergeleken (<a href="#s3-vergelijking">12</a>), een observatieformulier gemaakt voor een nieuwe doelgroep (<a href="#s3-test">7</a>) en teruggekeken op mijn leerdoelen (<a href="#s3-leerdoelen">10</a>).</td></tr>
+        <tr><td>Ontwerpen en realiseren</td><td>Handvormen, &ldquo;HOLD YOUR HANDS UP&rdquo;, een stip op het hoofd, een minder wazig beeld en geluid gebouwd, met uitleg waar mijn kennis over dark patterns vandaan komt en waarom ik ze zo inbouw (<a href="#s3-app">hoofdstuk 3</a>), kleine experimenten gedaan en verbeterd (<a href="#s3-experimenten">6</a>) en het dashboard opnieuw ontworpen met een kaart en gekoppelde profielen (<a href="#s3-dashboard">4</a>).</td></tr>
+        <tr><td>Managen en samenwerken</td><td>Een retrospective met verbeteracties, per issue story een apart formulier voor peer feedback (<a href="#s3-peer-feedback">hoofdstuk 5</a>), per story een document onder de video&rsquo;s (<a href="#s3-app">hoofdstuk 3</a>) en een misverstand in het team rustig opgelost (<a href="#s3-samenwerken">8</a>).</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ S3 RETROSPECTIVE ============ -->
+<section class="section" id="s3-retro">
+  <h2>1. Terugkijken op sprint 2</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Reflecteren</span><span>Feedback vragen en gebruiken</span><span>Samenwerken</span></p>
+  <div class="prose">
+    <p>Ik begon sprint 3 met mijn team weer met een 4L-retrospective, zodat ik de sprints goed kan vergelijken. Sprint 2 ging een stuk beter: ik was met het team op tijd bij de review, ik testte met onbekenden op Society 5.0 en ik zette de app online. De afspraken uit retro 1 werkten dus echt.</p>
+  </div>
+  <figure>
+    <img class="frame" src="media/s3-retro-4l.jpg" alt="4L-poster van sprint 2 met roze, oranje en gele sticky notes in de vakken Liked, Learned, Lacked en Longed" loading="lazy">
+    <figcaption>De 4L-poster. Ik leerde dat less is more en dat onbekenden eerlijke feedback geven. Ik miste de aanwezigheid van sommigen, genoeg testers en technische vaardigheden bij iedereen.</figcaption>
+  </figure>
+  <div class="prose">
+    <h3>Verbeteracties</h3>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Verbeteractie</th><th>Hoe ik het meet</th></tr></thead>
+      <tbody>
+        <tr><td>Less is more: de tekst in de app halveren</td><td>Ik tel de woorden per scherm aan het begin en eind van de sprint.</td></tr>
+        <tr><td>Geen Frankenstein: alleen functies die in één ontwerp passen</td><td>Elke nieuwe functie bespreek ik eerst met het team.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <h3>Mijn leerdoel</h3>
+    <p>In sprint 2 testte ik op Society 5.0, tussen studenten en docenten. Die mensen kennen school, technologie en vaak ook dark patterns. Ik wilde weten hoe iemand buiten die wereld op de app reageert. Daarom was mijn leerdoel voor sprint 3: <strong>zelf een test buiten school regelen met een doelgroep die ik nog niet had gesproken, en wat ik zie vastleggen in een observatieformulier.</strong></p>
+    <p>Dat is gelukt: ik testte bij de afdeling Sterilisatie van het OLVG West (<a href="#s3-test">hoofdstuk 7</a>).</p>
+    <p>Met deze verbeteracties in gedachten ging ik naar de opdrachtgever.</p>
+    <a class="doc" href="media/docs/s3-retrospective-sprint-2.pdf" target="_blank" rel="noopener"><span>PDF</span>Open de retrospective</a>
+  </div>
+</section>
+
+<!-- ============ S3 ISSUE STORIES ============ -->
+<section class="section" id="s3-stories">
+  <h2>2. Van feedback naar issue stories</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Feedback vragen en gebruiken</span><span>Proces documenteren</span></p>
+  <div class="prose">
+    <p>Ik legde het concept van het dashboard en de nieuwe versie van de spiegel voor aan Yuri, de opdrachtgever. Ik vroeg wat hij ervan vond en daarna brainstormde ik samen met hem. Het concept zelf zie je in <a href="#s3-dashboard">hoofdstuk 4</a>.</p>
+    <p>Yuri gaf feedback op twee onderdelen: het dashboard en de spiegel.</p>
+    <h3>Feedback op het dashboard</h3>
+    <ul>
+      <li>Het dashboard mag niet als een website voelen, maar als een echte applicatie.</li>
+      <li>Visueel sterk, met een donkere stijl en zo min mogelijk tekst.</li>
+    </ul>
+    <h3>Feedback op de spiegel</h3>
+    <ul>
+      <li>Handvormen in het camerabeeld, zodat je ziet waar je handen moeten.</li>
+      <li>Een stip op je hoofd, zodat je ziet waar je hoofd in beeld is.</li>
+    </ul>
+    <p>Samen met de tips uit de gesprekken met Carla, mijn coach, maakte ik van elk punt een issue story in GitLab (&ldquo;Als&hellip; wil ik&hellip; zodat&hellip;&rdquo;), elk met acceptatiecriteria. Zo wist ik precies wanneer een story af was. Wat ik voor de spiegel bouwde zie je in <a href="#s3-app">hoofdstuk 3</a>, het nieuwe dashboard in <a href="#s3-dashboard">hoofdstuk 4</a>.</p>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-board-1.png" alt="Issue stories 13, 15 en 18: dashboard, handvorm en HOLD YOUR HANDS UP" loading="lazy">
+      <figcaption><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/13" target="_blank" rel="noopener">issue story #13 Dashboard</a>, <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/15" target="_blank" rel="noopener">issue story #15 Handvormen</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/18" target="_blank" rel="noopener">issue story #18 HOLD YOUR HANDS UP</a>.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-board-2.png" alt="Issue stories 20, 16 en 17: jezelf op het dashboard, stip op het hoofd en minder wazig" loading="lazy">
+      <figcaption><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/20" target="_blank" rel="noopener">issue story #20 Jezelf op het dashboard</a>, <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/16" target="_blank" rel="noopener">issue story #16 Stip op het hoofd</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/17" target="_blank" rel="noopener">issue story #17 Minder wazig</a>.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <a class="doc" href="media/docs/s3-notulen-review-19-nov.pdf" target="_blank" rel="noopener"><span>PDF</span>Open de notulen van het reviewgesprek</a>
+    <a class="doc" href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/boards/44433" target="_blank" rel="noopener"><span>GitLab</span>Bekijk het issue board</a>
+  </div>
+</section>
+
+<!-- ============ S3 DE APP ============ -->
+<section class="section" id="s3-app">
+  <h2>3. De app: wat er nieuw is</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Ontwerpen</span><span>Realiseren</span><span>Itereren</span></p>
+  <div class="prose">
+    <p>De app moet voelen alsof de Fashion Police je aanhoudt, en tegelijk duidelijk zijn zonder uitleg. Daarom bouwde ik deze sprint:</p>
+    <ul>
+      <li><strong>Handvormen en een stip op je hoofd</strong> (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/15" target="_blank" rel="noopener">issue story #15 Handvormen</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/16" target="_blank" rel="noopener">issue story #16 Stip op het hoofd</a>). Je ziet meteen waar je hoofd en handen moeten, zonder dat je iets hoeft te lezen.</li>
+      <li><strong>HOLD YOUR HANDS UP</strong> (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/18" target="_blank" rel="noopener">issue story #18 HOLD YOUR HANDS UP</a>). Een knipperend rood bord, alsof je wordt aangehouden.</li>
+      <li><strong>Minder wazig</strong> (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/17" target="_blank" rel="noopener">issue story #17 Minder wazig</a>). Je ziet jezelf en je outfit goed, terwijl je gezicht altijd onherkenbaar blijft.</li>
+      <li><strong>Geluid.</strong> Een politiesirene bij &ldquo;HOLD YOUR HANDS UP&rdquo;, een tik bij het aftellen, een camera-klik bij de foto en een sirene met zwaailicht bij de onthulling.</li>
+      <li><strong>Altijd opnieuw bij foto 1.</strong> Opent een nieuwe bezoeker de app, dan begint hij weer bij foto 1 en niet bij de foto van de vorige bezoeker.</li>
+    </ul>
+    <p>Alles past in de stijl van het proces-verbaal dat er al was. Zo hield ik me aan de afspraak &ldquo;geen Frankenstein&rdquo;. Bij elke issue story maakte ik een schermopname, zodat je kunt zien dat de acceptatiecriteria werken.</p>
+    <p><strong>Elke user story heb ik ook gedocumenteerd.</strong> In een kort document staat wat het probleem was, wat ik heb veranderd, de belangrijkste code met uitleg, screenshots en de acceptatiecriteria. Zo kan iemand buiten het project snel snappen wat ik heb gedaan en makkelijker peer feedback geven. Het document van elke story staat steeds onder de video waar hij bij hoort.</p>
+  </div>
+  <p style="font-family:'JetBrains Mono',monospace;font-weight:700;color:#b3122e;border:2px solid #b3122e;display:inline-block;padding:8px 14px;margin:8px 0 14px;letter-spacing:.04em">&#128266; ZET JE GELUID AAN!!</p>
+  <figure>
+    <video class="frame" src="media/s3-video-sirene.mp4#t=0.1" poster="media/s3-video-sirene-poster.jpg" controls playsinline preload="metadata" aria-label="Video met geluid: HOLD YOUR HANDS UP knippert en de politiesirene gaat af"></video>
+    <figcaption>Met geluid: de politiesirene bij &ldquo;HOLD YOUR HANDS UP&rdquo;. De andere video&rsquo;s zijn zonder geluid.</figcaption>
+    <a class="doc" href="media/docs/s3-story-hold-your-hands-up.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #18 HOLD YOUR HANDS UP</a>
+  </figure>
+  <div class="pair">
+    <figure>
+      <video class="frame" src="media/s3-video-hands-up.mp4" poster="media/s3-video-hands-up-poster.jpg" controls muted playsinline preload="metadata" aria-label="Schermopname: het rode bord HOLD YOUR HANDS UP knippert zodra mijn hoofd in het zwarte vak zit"></video>
+      <figcaption><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/16" target="_blank" rel="noopener">issue story #16 Stip op het hoofd</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/18" target="_blank" rel="noopener">issue story #18 HOLD YOUR HANDS UP</a>: de stip wordt groen in het vak en &ldquo;HOLD YOUR HANDS UP&rdquo; knippert.</figcaption>
+      <a class="doc" href="media/docs/s3-story-stip.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #16 Stip op het hoofd</a>
+      <a class="doc" href="media/docs/s3-story-hold-your-hands-up.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #18 HOLD YOUR HANDS UP</a>
+    </figure>
+    <figure>
+      <video class="frame" src="media/s3-video-scan-reveal.mp4" poster="media/s3-video-scan-reveal-poster.jpg" controls muted playsinline preload="metadata" aria-label="Schermopname: handvormen worden groen, de app telt af, scant de outfit en toont het oordeel van foto 1"></video>
+      <figcaption><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/15" target="_blank" rel="noopener">issue story #15 Handvormen</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/17" target="_blank" rel="noopener">issue story #17 Minder wazig</a>: de handvormen worden groen, het aftellen start en je krijgt het oordeel van foto 1.</figcaption>
+      <a class="doc" href="media/docs/s3-story-handvormen.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #15 Handvormen</a>
+      <a class="doc" href="media/docs/s3-story-minder-wazig.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #17 Minder wazig</a>
+    </figure>
+  </div>
+  <figure>
+    <video class="frame" src="media/s3-video-foto-2-4-dossier.mp4" poster="media/s3-video-foto-2-4-dossier-poster.jpg" controls muted playsinline preload="metadata" aria-label="Schermopname: foto 2 tot en met 4 en daarna het dossier met alles wat de app over mij weet"></video>
+    <figcaption>Foto 2 tot en met 4 en daarna het dossier: &ldquo;Je hebt me in een paar minuten 11 dingen over jezelf verteld.&rdquo;</figcaption>
+  </figure>
+  <div class="prose">
+    <h3>Waar ik mijn kennis over dark patterns vandaan haal</h3>
+    <p>Mijn kennis komt vooral uit mijn eigen onderzoek naar de dark value <strong>surveillance</strong>. Mijn onderzoeksvraag was: welke risico&rsquo;s op surveillance ontstaan door Fashion Police, voor gebruikers, de opdrachtgever, omstanders en de maatschappij? Ik gebruikte drie methodes uit de BOKSA: literatuuronderzoek, een stakeholderanalyse en een kritische blik op ons eigen prototype.</p>
+    <p>Daarbij leerde ik van echte voorbeelden:</p>
+    <ul>
+      <li><strong>Reclamezuilen op NS-stations</strong> (NOS, 2017) maten zonder te vragen hoe lang je keek en schatten je leeftijd en geslacht. &ldquo;We slaan niets op&rdquo; bleek niet genoeg: volgens de Autoriteit Persoonsgegevens begint het probleem al bij het kijken.</li>
+      <li><strong>Amazon Echo Look</strong> gaf met AI je outfit een score, net als onze spiegel. Het verschil: daar koos je er zelf voor.</li>
+      <li><strong>Clearview AI</strong> verzamelde zonder toestemming miljarden foto&rsquo;s en kreeg een boete van 30,5 miljoen euro. Foto&rsquo;s voor het ene doel worden ongemerkt voor iets anders gebruikt.</li>
+    </ul>
+    <h3>Feedback op mijn onderzoek en wat ik ermee deed</h3>
+    <p>Op de eerste versie van mijn onderzoek kreeg ik deze feedback van mijn docent:</p>
+  </div>
+  <figure style="max-width:560px">
+    <img class="frame" src="media/s3-feedback-onderzoek.jpg" alt="Feedback van mijn docent op de eerste versie van mijn onderzoek: prima analyse, goede bronnen, alinea's soms kort, goed onderscheid tussen provocatype en echt gebruik" loading="lazy">
+    <figcaption>De feedback van mijn docent op de eerste versie van mijn onderzoek.</figcaption>
+  </figure>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Feedback</th><th>Hoe ik het verwerkte in versie 2</th></tr></thead>
+      <tbody>
+        <tr><td>Alinea&rsquo;s zijn soms kort, punten kunnen meer uitgewerkt</td><td>Waar ik eerst alleen een risico noemde, leg ik nu ook uit waarom het een probleem is en wat de gevolgen zijn. Bijvoorbeeld wat het betekent dat je al gefotografeerd bent voordat je nee kunt zeggen.</td></tr>
+        <tr><td>Maak onderscheid tussen het provocatype en echt gebruik</td><td>Bij elke stakeholder beschrijf ik nu twee situaties: ons prototype op school, en een spiegel die echt in een winkel of op een station hangt. Dat komt ook terug in de inleiding en de conclusie.</td></tr>
+        <tr><td>Het provocatype wil de vraag stellen: moeten we dit willen?</td><td>In de inleiding leg ik uit wat een provocatype is. In de conclusie beantwoord ik de vraag zelf: niet zonder echte toestemming vooraf, en niet op plekken waar mensen er niet omheen kunnen.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <h3>Wat ik ervan leerde</h3>
+    <ul>
+      <li><strong>Een risico is niet altijd even groot.</strong> Het hangt af van de context: waar de technologie staat, wie er in beeld komt en wie er belang bij heeft. In mijn eerste versie schreef ik alsof ons schoolprototype dezelfde risico&rsquo;s had als een echt product.</li>
+      <li><strong>Wat een provocatype is.</strong> We bouwen geen perfecte spiegel. We laten mensen voelen hoe het is om bekeken en beoordeeld te worden, zodat ze zich afvragen of we dit wel moeten willen.</li>
+      <li><strong>Een punt noemen is niet hetzelfde als een punt uitwerken.</strong> Een goede alinea zegt wat het risico is, waarom het een probleem is en wat het betekent voor ons project.</li>
+      <li><strong>Privacy gaat niet alleen over wat je bewaart, maar ook over wie je bekijkt.</strong> Dat zie je terug in de app: de spiegel bewaart weinig, maar het dossier laat zien hoeveel hij al weet door alleen te kijken en te vragen.</li>
+    </ul>
+    <p>De namen van de trucs, zoals confirmshaming, nep social proof en valse urgentie, komen uit de bekende lijst met dark patterns van Harry Brignull (<a href="https://www.deceptive.design/types" target="_blank" rel="noopener">deceptive.design</a>). Bij elke truc in de app vroeg ik me af: welk dark pattern is dit, en hoe laat ik het voelen zonder dat de bezoeker het meteen doorheeft?</p>
+    <a class="doc" href="media/docs/s3-onderzoek-surveillance-v2.pdf" target="_blank" rel="noopener"><span>PDF</span>Open mijn onderzoek naar surveillance (versie 2, na feedback)</a>
+    <a class="doc" href="media/docs/onderzoek-surveillance.pdf" target="_blank" rel="noopener"><span>PDF</span>Versie 1</a>
+  </div>
+  <div class="prose">
+    <h3>Waarom ik ze zo inbouw</h3>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Wat de bezoeker ziet</th><th>Dark pattern</th><th>Waarom ik het zo bouwde</th></tr></thead>
+      <tbody>
+        <tr><td>&ldquo;HOLD YOUR HANDS UP&rdquo;, sirene en zwaailicht</td><td>Autoriteit en druk</td><td>Als de politie iets zegt, doe je het. Wie zijn handen omhoog heeft, staat al &ldquo;mee te werken&rdquo; voordat hij nadenkt. Zo stapt de bezoeker zonder twijfel in.</td></tr>
+        <tr><td>Een grappig oordeel en een herkansing</td><td>Gamification</td><td>Een spel wil je uitspelen. Daardoor maakt de bezoeker nog een foto en geeft hij nog een antwoord. Bij het OLVG zag ik precies dit gebeuren.</td></tr>
+        <tr><td>&ldquo;Waar ga je straks heen?&rdquo; tussen de foto&rsquo;s</td><td>Een onschuldige vraag</td><td>Tussen twee grapjes voelt een persoonlijke vraag niet persoonlijk. Daarom stel ik hem midden in het spel en niet aan het begin.</td></tr>
+        <tr><td>&ldquo;41 mensen deden je vandaag voor&rdquo; en een aftelklok</td><td>Nep social proof en valse urgentie</td><td>Als anderen het ook doen en de tijd loopt, denk je niet na. Zo geeft de bezoeker sneller zijn Instagram.</td></tr>
+        <tr><td>De QR-code</td><td>Stil meekijken</td><td>Je scant om je uitslag te zien. Ondertussen stuurt je telefoon zelf het merk, de taal en de plek mee. Je hoeft niets in te vullen, dus je merkt het niet.</td></tr>
+        <tr><td>Het dossier aan het einde</td><td>De onthulling</td><td>Pas hier ziet de bezoeker wat hij heeft weggegeven, met &ldquo;Wis mijn gegevens&rdquo; erbij. Dat moment van schrikken is de les van Fashion Police. Uit mijn onderzoek wist ik dat mensen surveillance meestal niet merken. Hier laat ik het w&eacute;l zien.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <h3>Werkt het echt?</h3>
+    <p>Kennis uit een lijst is pas iets waard als je ziet dat het werkt bij echte mensen. Dat zag ik bij het OLVG (<a href="#s3-test">hoofdstuk 7</a>). Een medewerker vond de spiegel zo grappig dat ze steeds doorging: nog een foto, nog een vraag. Pas bij het dossier had ze door dat ik al die tijd informatie uit haar haalde. Daarmee zag ik twee keuzes uit de tabel werken: het spel houdt je vast (gamification), en een persoonlijke vraag tussen twee grapjes valt niet op. De cijfers bevestigen het: alle zeven deelnemers beantwoordden &ldquo;Waarom ben je hier?&rdquo; en scanden de QR-code, en vier van de zeven merkten de trucs pas bij de onthulling.</p>
+    <a class="doc" href="https://alivdp-fashion-police.hf.space/" target="_blank" rel="noopener"><span>App</span>Probeer de app zelf</a>
+  </div>
+</section>
+
+<!-- ============ S3 DASHBOARD ============ -->
+<section class="section" id="s3-dashboard">
+  <h2>4. Het dashboard</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Ontwerpen</span><span>Realiseren</span><span>Ethiek</span></p>
+  <div class="prose">
+    <p>Het dashboard (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/13" target="_blank" rel="noopener">issue story #13 Dashboard</a>) laat zien hoeveel gegevens de app verzamelt. Als eerste versie maakte ik een concept: een overzicht voor de beheerder met grafieken over gebruikers, outfits, bestemmingen en telefoons. Dit concept legde ik voor aan Yuri.</p>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-dashboard-concept.jpg" alt="Concept van het dashboard: licht overzicht met een donker menu, tegels met actieve gebruikers, outfits, locaties en style score" loading="lazy">
+      <figcaption>Het concept: een overzicht met grote getallen per tegel.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-dashboard-concept-2.jpg" alt="Concept van het dashboard: de meest gedragen outfits als balken en de gebruikte telefoons als donut" loading="lazy">
+      <figcaption>Verder naar beneden: de meest gedragen outfits en de gebruikte telefoons.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <a class="doc" href="media/docs/s3-dashboard-concept.pdf" target="_blank" rel="noopener"><span>PDF</span>Open het concept van het dashboard</a>
+    <h3>Wat ik met de feedback deed</h3>
+    <p>Yuri vond dat het concept te veel als een website voelde. Hij wilde een echte applicatie, visueel sterk, donker en met zo min mogelijk tekst. Dit deed ik ermee:</p>
+    <ul>
+      <li><strong>Geen website meer.</strong> Het menu, de welkomsttekst en de knoppen zijn weg. Het dashboard is nu &eacute;&eacute;n scherm, als een bewakingsapp.</li>
+      <li><strong>Donker en visueel.</strong> In versie 1 maakte ik het zwart, met een draaiende radar, ringen en scanlijnen.</li>
+      <li><strong>Minder tekst.</strong> Per tegel &eacute;&eacute;n groot getal. Wil je meer weten, dan klik je erop.</li>
+    </ul>
+    <p>In versie 2 liet ik het dashboard aansluiten op de stijl van de app, zodat spiegel en dashboard &eacute;&eacute;n geheel zijn (&ldquo;geen Frankenstein&rdquo;). Ook breidde ik het uit:</p>
+    <ul>
+      <li><strong>Een kaart met het Wibauthuis in het midden.</strong> Elke stip is een bezoeker op de plek waar hij meedeed, met een radar die over de buurt draait.</li>
+      <li><strong>Gekoppelde profielen.</strong> Een Instagram en een telefoonnummer zeggen los weinig. Samen, met de plek en de tijd erbij, wijzen ze naar &eacute;&eacute;n persoon.</li>
+      <li><strong>Grote getallen per tegel.</strong> Je ziet in &eacute;&eacute;n oogopslag hoeveel er verzameld is.</li>
+    </ul>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-dashboard-v1.jpg" alt="Eerste versie van het dashboard: zwart met een radar vol rode en witte stippen, ringen en balken" loading="lazy">
+      <figcaption>Versie 1: donker, met een radar, ringen en balken.</figcaption>
+      <a class="doc" href="media/docs/s3-story-dashboard.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #13 Dashboard, versie 1</a>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-dashboard.jpg" alt="Tweede versie van het dashboard met een kaart van Amsterdam rond het Wibauthuis en tegels met grote getallen" loading="lazy">
+      <figcaption>Versie 2: een kaart rond het Wibauthuis en tegels met grote getallen.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <h3>Waarom dit zo dark is</h3>
+    <p>Los voelt elk gegeven onschuldig. Een stuk van je telefoonnummer, een Instagram, de tijd waarop je meedeed, de plek, je stijl, of je telefoon in lichte modus staat. Niemand denkt daar twee keer over na. Maar het dashboard legt alles naast elkaar. Je telefoonnummer hangt aan je Instagram, je Instagram aan je foto, en de plek en tijd vertellen waar je was. Zo wordt een rijtje losse gegevens ineens een <strong>persoon die je heel makkelijk kunt vinden</strong>.</p>
+    <p>Het ergste is dat de bezoeker er niets voor hoeft te doen. Het merk van je telefoon en de plek komen automatisch mee met de QR-code. Je nummer geef je zelf, voor &ldquo;Stuur mijn uitslag via WhatsApp&rdquo;. Waarom je hier bent vroeg de spiegel als een grapje tussen de foto&rsquo;s. Precies zo werken echte databedrijven: ze koppelen kleine stukjes uit verschillende bronnen tot een volledig profiel. Met &eacute;&eacute;n klik zie je dat hier gebeuren.</p>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-dashboard-dossier.jpg" alt="Dossier van een gekoppeld profiel met een verzonnen Instagram en telefoonnummer" loading="lazy">
+      <figcaption>Klik je op een stip, dan opent het dossier van een gekoppeld profiel.</figcaption>
+    </figure>
+    <figure>
+      <video class="frame" src="media/s3-video-dashboard.mp4" poster="media/s3-video-dashboard-poster.jpg" controls muted playsinline preload="metadata" aria-label="Schermopname: ik klik door de telefoonnummers en profielen op het dashboard en open de dossiers"></video>
+      <figcaption>Van een telefoonnummer naar een Instagram, een plek en een tijd: in een paar klikken heb je een persoon.</figcaption>
+      <a class="doc" href="media/docs/s3-story-dashboard-v2.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #13 Dashboard, versie 2</a>
+    </figure>
+  </div>
+  <div class="prose">
+    <p>In <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/20" target="_blank" rel="noopener">issue story #20 Jezelf op het dashboard</a> beschreef ik hoe je als bezoeker jezelf op het dashboard terugziet. Met de app en het dashboard klaar wilde ik weten hoe echte mensen erop reageren.</p>
+    <a class="doc" href="media/docs/s3-story-jezelf-op-dashboard.pdf" target="_blank" rel="noopener"><span>PDF</span>Document issue story #20 Jezelf op het dashboard</a>
+  </div>
+</section>
+
+
+
+<!-- ============ S3 PEER FEEDBACK ============ -->
+<section class="section" id="s3-peer-feedback">
+  <h2>5. Peer feedback op mijn issue stories</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Peer feedback</span><span>Feedback vragen en gebruiken</span></p>
+  <div class="prose">
+    <p>Ik wilde per onderdeel weten wat medestudenten ervan vonden. Goede feedback geven is lastig als je niet weet waarom iets is gebouwd. Daarom maakte ik het mijn medestudenten zo makkelijk mogelijk:</p>
+    <ul>
+      <li><strong>Een document per issue story.</strong> Daarin staat het probleem, wat ik heb veranderd en waarom, de code en de acceptatiecriteria. Zo kon iedereen zien waarom ik iets erin heb gezet en wat de uitkomst is.</li>
+      <li><strong>De app zelf laten zien.</strong> Ze probeerden het onderdeel eerst uit, zodat ze over hun eigen ervaring vertelden en niet alleen over een plaatje.</li>
+      <li><strong>Per issue story een apart formulier.</strong> In Microsoft Forms maakte ik voor elke story een los formulier met drie vragen: een cijfer van 1 tot 5, wat werkt goed en wat kan beter. Zo ging de feedback over &eacute;&eacute;n onderdeel tegelijk.</li>
+    </ul>
+    <p>Daardoor kreeg ik geen algemene reactie (&ldquo;ziet er goed uit&rdquo;), maar gerichte feedback per onderdeel.</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Issue story</th><th>Cijfer</th><th>Wat werkt goed</th><th>Wat kan beter</th><th>Wat ik ermee doe</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/15" target="_blank" rel="noopener">#15 Handvormen</a></td><td>&ndash;</td><td>&ldquo;Ik wist gelijk waar ik mijn handen moest plaatsen. Bij de vorige demo moest je het lezen en raakten sommigen in de war.&rdquo;</td><td>&ldquo;Ik zou de handen niet mee laten bewegen met het hoofd, maar naast het balkje laten, zodat je een vaste positie hebt.&rdquo;</td><td>Yuri zei in de sprint review precies hetzelfde. In sprint 4 zet ik de handvormen op een vaste plek naast het balkje.</td></tr>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/16" target="_blank" rel="noopener">#16 Stip op het hoofd</a></td><td>5/5</td><td>&ldquo;De stip is rood als je hoofd niet in de balk zit en wordt groen als je hem erin plaatst. Zo weet je dat het goed is.&rdquo;</td><td>&ldquo;Hij kan iets kleiner, hij neemt te veel beeld in beslag.&rdquo;</td><td>Ook dit noemde Yuri. Ik maak de stip kleiner.</td></tr>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/17" target="_blank" rel="noopener">#17 Minder wazig</a></td><td>5/5</td><td>&ldquo;Nu kan ik mijn lichaam zien en zie ik zeker dat ook mijn broek in beeld staat.&rdquo;</td><td>&ldquo;Ik zou het zo laten, zo is het top.&rdquo;</td><td>Ik laat het zoals het is.</td></tr>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/18" target="_blank" rel="noopener">#18 HOLD YOUR HANDS UP</a></td><td>4/5</td><td>&ldquo;Het voelt een beetje verplicht en geschrokken. Past goed bij de projectnaam.&rdquo;</td><td>&ldquo;Misschien wat kleiner in beeld, hij pakt te veel beeld.&rdquo;</td><td>Ik maak het bord kleiner, zodat je jezelf beter blijft zien.</td></tr>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/13" target="_blank" rel="noopener">#13 Dashboard</a></td><td>5/5</td><td>&ldquo;Dat je echt kan doorklikken en de gegevens met elkaar connected zijn.&rdquo;</td><td>&ldquo;Misschien de CSS, de stijl is een beetje anders.&rdquo;</td><td>Ik leg de stijl van het dashboard en de app naast elkaar en trek de verschillen gelijk.</td></tr>
+        <tr><td><a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/20" target="_blank" rel="noopener">#20 Jezelf op het dashboard</a></td><td>4/5</td><td>&ldquo;Je kan jezelf zien en doorklikken op alle info die ik je gegeven heb zonder dat ik het doorhad.&rdquo;</td><td>&ldquo;Misschien wat minder informatie, nu kan ik van iedereen informatie vinden.&rdquo;</td><td>Een terecht punt: de bezoeker moet zichzelf zien, niet anderen. Ik laat andere bezoekers alleen nog anoniem zien.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <h3>Wat ik hiervan leerde</h3>
+    <p>Twee punten kwamen zowel van medestudenten als van Yuri: de handvormen op een vaste plek en een kleinere stip. Als twee groepen los van elkaar hetzelfde zeggen, weet ik zeker dat het een echt probleem is. Die pak ik in sprint 4 als eerste op. Ook zag ik dat de beeldtaal werkt: een medestudent die de vorige demo had gezien, merkte zelf op dat hij nu niets meer hoefde te lezen.</p>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-peer-handvormen.jpg" alt="Peer feedback op issue story 15 Handvormen in Microsoft Forms" loading="lazy">
+      <figcaption>#15 Handvormen</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-peer-stip.jpg" alt="Peer feedback op issue story 16 Stip op het hoofd in Microsoft Forms, cijfer 5" loading="lazy">
+      <figcaption>#16 Stip op het hoofd</figcaption>
+    </figure>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-peer-minder-wazig.jpg" alt="Peer feedback op issue story 17 Minder wazig in Microsoft Forms, cijfer 5" loading="lazy">
+      <figcaption>#17 Minder wazig</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-peer-hands-up.jpg" alt="Peer feedback op issue story 18 HOLD YOUR HANDS UP in Microsoft Forms, cijfer 4" loading="lazy">
+      <figcaption>#18 HOLD YOUR HANDS UP</figcaption>
+    </figure>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-peer-dashboard.jpg" alt="Peer feedback op issue story 13 Dashboard in Microsoft Forms, cijfer 5" loading="lazy">
+      <figcaption>#13 Dashboard</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-peer-jezelf-dashboard.jpg" alt="Peer feedback op issue story 20 Jezelf op het dashboard in Microsoft Forms, cijfer 4" loading="lazy">
+      <figcaption>#20 Jezelf op het dashboard</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ S3 EXPERIMENTEN ============ -->
+<section class="section" id="s3-experimenten">
+  <h2>6. Mijn experimenten: proberen, falen, verbeteren</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Prototypen</span><span>Itereren</span><span>Debuggen</span></p>
+  <div class="prose">
+    <p>Niet alles werkte in &eacute;&eacute;n keer. Ik bouw in kleine stappen: iets proberen, kijken wat er gebeurt en dan verbeteren. Ook het dashboard bouwde ik in drie prototypes: een concept, een donkere versie 1 en versie 2 in de stijl van de app (<a href="#s3-dashboard">hoofdstuk 4</a>). Dit zijn de kleinere experimenten van deze sprint, steeds met eerst en nu:</p>
+  </div>
+  <div class="prose">
+    <h3>1. Hoe wazig mag het beeld zijn?</h3>
+    <p><strong>Hoe ik erop kwam:</strong> geen feedback van een ander, maar mijn eigen test. Toen ik de app zelf gebruikte, zag ik mijn outfit niet, terwijl de spiegel juist over je outfit oordeelt.</p>
+    <p>Ik probeerde eerst het hele beeld wazig te maken, zodat niemand herkenbaar is. <strong>Wat er misging:</strong> je zag je eigen outfit niet meer, terwijl het daar juist om gaat. <strong>Wat ik deed:</strong> het beeld bijna scherp gemaakt. Alleen je gezicht zit achter een zwart vak (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/17" target="_blank" rel="noopener">issue story #17 Minder wazig</a>).</p>
+  </div>
+  <div class="pair" style="max-width:720px">
+    <figure>
+      <img class="frame" src="media/s3-exp-wazig-voor.jpg" alt="De app met een heel wazig beeld: je outfit is niet te zien" loading="lazy">
+      <figcaption>Eerst: alles wazig, ook je outfit.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-exp-wazig-na.jpg" alt="De app met een scherp beeld van mijn outfit en een zwart vak over mijn gezicht" loading="lazy">
+      <figcaption>Nu: je outfit is scherp, je gezicht blijft verborgen.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> eerst maakte ik het hele beeld wazig met <code>blur(40px)</code>. Nu is het beeld bijna scherp en teken ik alleen om het gezicht een ovaal met een sterke vervaging (<code>static/js/camera.js</code>).</p>
+  </div>
+<pre><code>const SOFT_BLUR = 3;   <span class="c">// eerst 40: alles wazig. Nu bijna scherp</span>
+const FACE_BLUR = 45;  <span class="c">// het gezicht zelf: altijd onherkenbaar</span>
+
+<span class="c">// alleen binnen de ovaal om het gezicht wordt het beeld wazig</span>
+ctx.ellipse(face.x, face.y, face.rx, face.ry, 0, 0, Math.PI * 2);
+ctx.clip();
+ctx.filter = `blur(${FACE_BLUR}px)`;
+ctx.drawImage(video, 0, 0, width, height);</code></pre>
+  <div class="prose">
+    <h3>2. Laten zien waar je hoofd en handen moeten</h3>
+    <p><strong>Hoe ik erop kwam:</strong> feedback van Yuri, de opdrachtgever, in het <a href="media/docs/s3-notulen-review-19-nov.pdf" target="_blank" rel="noopener">reviewgesprek</a>:</p>
+    <blockquote>&ldquo;Handposities in het camerabeeld: In het camerabeeld komen handvormen die laten zien waar de gebruiker zijn handen moet plaatsen.&rdquo;</blockquote>
+    <blockquote>&ldquo;Markering voor het hoofd: Op het hoofd van de gebruiker verschijnt een stip, zodat hij ziet waar zijn hoofd zich bevindt.&rdquo;</blockquote>
+    <p>In sprint 2 stond er alleen een zwart vak en een checklist. <strong>Wat er misging:</strong> bezoekers moesten lezen wat ze moesten doen en zagen niet of hun hoofd goed stond. <strong>Wat ik deed:</strong> met pose-herkenning (MoveNet) zoek ik je ogen en neus. Daar komt een stip die groen wordt in het vak, en naast je hoofd staan twee handvormen (<a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/15" target="_blank" rel="noopener">#15</a> en <a href="https://gitlab.fdmci.hva.nl/addia/studio-dark-tech-projects-2026-20267-semester-1-group-fashion-police/-/issues/16" target="_blank" rel="noopener">#16</a>).</p>
+  </div>
+  <div class="pair" style="max-width:720px">
+    <figure>
+      <img class="frame" src="media/s3-exp-stip-voor.jpg" alt="Sprint 2: alleen een zwart vak met een doodshoofd en een checklist" loading="lazy">
+      <figcaption>Eerst: alleen een vak en een checklist om te lezen.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-exp-stip-na.jpg" alt="Sprint 3: een groene stip op mijn hoofd en twee handvormen" loading="lazy">
+      <figcaption>Nu: een stip en handvormen, je hoeft niets te lezen.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> ik zette MoveNet om naar <em>multipose</em>, zodat het model iedereen in beeld ziet. Daarna kies ik zelf de bezoeker: de persoon die het grootst in beeld is, dus het dichtst bij de spiegel staat. Mensen op de achtergrond worden genegeerd.</p>
+  </div>
+<pre><code>modelType: poseDetection.movenet.modelType.MULTIPOSE_LIGHTNING,
+
+function pickVisitor(poses) {
+  let best = null, bestSize = 0;
+  for (const pose of poses) {
+    let size = poseSize(pose);  <span class="c">// hoe groot is deze persoon in beeld?</span>
+    <span class="c">// wie ik al volgde krijgt een kleine voorsprong, zo springt de stip niet</span>
+    if (visitorId != null &amp;&amp; pose.id === visitorId) size *= 1.3;
+    if (size &gt; bestSize) { best = pose; bestSize = size; }
+  }
+  visitorId = best &amp;&amp; best.id != null ? best.id : null;
+  return best;
+}</code></pre>
+  <div class="prose">
+    <h3>3. Geluid toevoegen</h3>
+    <p><strong>Hoe ik erop kwam:</strong> feedback van Carla, mijn coach, in een coachingsgesprek. Zij gaf de tip om geluid toe te voegen. Ik koos voor een politiesirene, omdat je een aanhouding pas echt voelt als je hem hoort. Dat het daarna misging, merkte ik zelf toen ik de app testte.</p>
+    <p>Ik voegde een sirene, een tik en een klik toe met de Web Audio API. <strong>Wat er misging:</strong> na de update werd mijn hoofd niet meer herkend. Als het geluid niet laadde, liep de hele camera vast. <strong>Wat ik deed:</strong> een veilige terugval gebouwd. Werkt het geluid niet, dan werkt de camera gewoon door.</p>
+  </div>
+  <div class="pair" style="max-width:720px">
+    <figure>
+      <img class="frame" src="media/s3-exp-geluid-voor.jpg" alt="De app herkent mijn hoofd niet: alle vinkjes staan nog uit" loading="lazy">
+      <figcaption>Eerst: na de update bleven de vinkjes uit.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-exp-geluid-na.jpg" alt="De app met HOLD YOUR HANDS UP terwijl de sirene klinkt" loading="lazy">
+      <figcaption>Nu: hoofd herkend, de sirene gaat af.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> elk geluid gaat via een veilige functie <code>geluid()</code>. Gaat er iets mis met het geluid, dan vangt <code>try/catch</code> de fout op. En als <code>geluid.js</code> helemaal niet laadt, maakt <code>camera.js</code> zelf een lege versie aan. Zo loopt de camera nooit meer vast.</p>
+  </div>
+<pre><code><span class="c">// geluid.js: een fout in het geluid stopt de camera niet</span>
+function geluid(naam, ...args) {
+  try {
+    if (typeof FPGeluid !== "undefined" &amp;&amp; typeof FPGeluid[naam] === "function") FPGeluid[naam](...args);
+  } catch (e) {}
+}
+
+<span class="c">// camera.js: laadt geluid.js niet? Dan een lege functie, de camera werkt door</span>
+if (typeof geluid !== "function") {
+  window.geluid = function () {};
+}</code></pre>
+  <div class="prose">
+    <h3>4. Een kaart in het dashboard</h3>
+    <p><strong>Hoe ik erop kwam:</strong> feedback van Yuri, de opdrachtgever, in het <a href="media/docs/s3-notulen-review-19-nov.pdf" target="_blank" rel="noopener">reviewgesprek</a>:</p>
+    <blockquote>&ldquo;Functioneel en visueel: Het ontwerp moet visueel sterk zijn en de gebruiker moet er direct mee aan de slag kunnen.&rdquo;</blockquote>
+    <p>Ik probeerde eerst een strakke kaart van CARTO. <strong>Wat er misging:</strong> overal op de kaart stond &ldquo;API key required&rdquo;, omdat je daar een sleutel voor nodig hebt. <strong>Wat ik deed:</strong> overgestapt op OpenStreetMap, dat zonder sleutel werkt.</p>
+  </div>
+  <div class="pair" style="max-width:720px">
+    <figure>
+      <img class="frame" src="media/s3-exp-kaart-voor.jpg" alt="Lege kaart met overal de tekst API KEY REQUIRED" loading="lazy">
+      <figcaption>Eerst: geen kaart, alleen &ldquo;API key required&rdquo;.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-exp-kaart-na.jpg" alt="Kaart van Amsterdam met het Wibauthuis in het midden en stippen van bezoekers" loading="lazy">
+      <figcaption>Nu: een echte kaart rond het Wibauthuis.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> ik wisselde van kaartdienst. OpenStreetMap heeft geen sleutel nodig. Het midden van de kaart is het Wibauthuis (<code>templates/dashboard.html</code>).</p>
+  </div>
+<pre><code>const HOME = [52.3595, 4.9090];  <span class="c">// het Wibauthuis</span>
+
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: "&copy; OpenStreetMap",
+}).addTo(map);</code></pre>
+  <div class="prose">
+    <h3>5. De tegels van het dashboard</h3>
+    <p><strong>Hoe ik erop kwam:</strong> feedback van Yuri, de opdrachtgever, in het <a href="media/docs/s3-notulen-review-19-nov.pdf" target="_blank" rel="noopener">reviewgesprek</a>:</p>
+    <blockquote>&ldquo;Geen website-uitstraling: Het dashboard moet niet aanvoelen als een website, maar als een echte applicatie.&rdquo;</blockquote>
+    <blockquote>&ldquo;Minder tekst: Er moet zo min mogelijk tekst in beeld staan. De informatie wordt vooral visueel overgebracht.&rdquo;</blockquote>
+    <p>In elke tegel zette ik ringen en grafieken. <strong>Wat er misging:</strong> het was druk, en op een kleiner scherm liepen de ringen over de titels heen. <strong>Wat ik deed:</strong> het opnieuw ontworpen met per tegel &eacute;&eacute;n groot getal. De tegels passen zich aan het scherm aan.</p>
+  </div>
+  <div class="pair" style="max-width:720px">
+    <figure>
+      <img class="frame" src="media/s3-exp-tegels-voor.jpg" alt="Dashboard met grote ringen en grafieken in elke tegel" loading="lazy">
+      <figcaption>Eerst: grote ringen, druk en over de titels heen.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-exp-tegels-na.jpg" alt="Dashboard met een kaart en rustige tegels met grote getallen" loading="lazy">
+      <figcaption>Nu: rustige tegels met &eacute;&eacute;n groot getal.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> per tegel staat nu één groot getal (<code>.kpi</code>). De lettergrootte past zich aan de hoogte van het scherm aan met <code>clamp()</code>. Op een smal scherm staan de tegels onder elkaar.</p>
+  </div>
+<pre><code>.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+/* groot getal per tegel, groeit en krimpt mee met het scherm */
+.kpi { font-size: clamp(28px, 5.2vh, 52px); line-height: 1; }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: 1fr; }  /* smal scherm: onder elkaar */
+}</code></pre>
+  <div class="prose">
+    <h3>6. Altijd terug naar foto 1</h3>
+    <p><strong>Hoe ik erop kwam:</strong> mijn eigen test van de online versie. Toen ik een nieuw tabblad opende, zag ik nog de foto van de vorige keer.</p>
+    <p>Ik liet de browser onthouden of iemand nieuw is (sessionStorage). <strong>Wat er misging:</strong> op mijn laptop werkte het, maar online bleef de app op foto 2 of 3 staan. Een nieuwe bezoeker zag dan de foto van de vorige. <strong>Wat ik deed:</strong> het naar de server verplaatst. Die kijkt waar je vandaan komt en begint een nieuwe bezoeker altijd bij foto 1.</p>
+  </div>
+  <div class="prose">
+    <p><strong>Zo deed ik het in de code:</strong> de server kijkt waar je vandaan komt (<code>flask_app.py</code>). Open je de app nieuw, via een nieuw tabblad, link of QR-code, dan wist hij de vorige bezoeker en begin je bij foto 1.</p>
+  </div>
+<pre><code>def came_from_app():
+    <span class="c"># Kwam je via een knop in de app zelf? Nee = je opende de app net</span>
+    ref = request.referrer
+    return bool(ref) and urlparse(ref).netloc == request.host
+
+@app.route('/')
+def index():
+    last = session.get('last_activity')
+    if session.get('scan_count') and (
+        not came_from_app()
+        or session.get('revealed')
+        or (last and time.time() - last &gt; IDLE_RESET_SECONDS)
+    ):
+        wipe_visitor()  <span class="c"># nieuwe bezoeker: terug naar foto 1</span>
+    return render_template('camera.html')</code></pre>
+  <div class="prose">
+    <p>Wat ik hiervan leerde: een idee werkt pas echt als het online werkt, op een ander scherm en met meer mensen in beeld. Daarom test ik nu na elke stap ook de online versie.</p>
+  </div>
+</section>
+
+<!-- ============ S3 TEST OLVG ============ -->
+<section class="section" id="s3-test">
+  <h2>7. Testen bij het OLVG</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Testen met gebruikers</span><span>Field testing</span><span>Persoonlijk leiderschap</span></p>
+  <div class="prose">
+    <p>Voor de test wilde ik &lsquo;out of the box&rsquo; gaan. Testen op school of in de bibliotheek vond ik te voorspelbaar. Daarom vroeg ik de manager van de afdeling Sterilisatie van het OLVG West of ik langs mocht komen om met de medewerkers te testen. Zij vonden het een leuk idee.</p>
+    <p>Ik ken de afdeling goed. Eerder heb ik daar een dashboard gemaakt en ge&iuml;mplementeerd dat de huidige stand van de te steriliseren instrumenten laat zien. Zo hebben de medewerkers grip op hun werk en zien ze of ze op schema lopen. Ik heb ze ook getraind in het gebruik ervan. Deze groep werkt dus elke dag met een dashboard dat hen volgt. Daarom vond ik het een goede plek om de nieuwe versie van de app &eacute;n het dashboard te testen: hoe kijken zij naar een dashboard dat laat zien wat er over j&oacute;u verzameld is?</p>
+    <h3>Plan van aanpak</h3>
+    <p>Voor de test maakte ik een plan van aanpak met een observatieformulier per deelnemer. Mijn onderzoeksvraag:</p>
+    <blockquote>Merken deelnemers dat ze worden overgehaald om persoonlijke informatie te delen, of merken ze dat pas aan het einde? En hoe kijken mensen die zelf met een werkdashboard werken naar mijn dashboard?</blockquote>
+    <ul>
+      <li><strong>Afspraken vooraf.</strong> De manager gaf toestemming. Meedoen is vrijwillig, iedereen tekent eerst een toestemmingsformulier en na elke deelnemer wis ik alle gegevens met &ldquo;Wis mijn gegevens&rdquo;.</li>
+      <li><strong>Niets verklappen.</strong> Ik zei alleen: &ldquo;Laat de spiegel je outfit beoordelen en ga zo ver als je zelf wilt.&rdquo;</li>
+      <li><strong>Drie minuten per deelnemer.</strong> Twee minuten de spiegel tot en met de onthulling, dertig seconden het dashboard met &eacute;&eacute;n vraag en dertig seconden &eacute;&eacute;n vraag achteraf. Zo kwam het werk niet stil te liggen.</li>
+      <li><strong>Wat ik observeerde.</strong> Of het duidelijk was, hoeveel foto&rsquo;s iemand maakte, de reactie op de sirene, of iemand de QR-code scande en zijn Instagram gaf, en wanneer iemand de trucs doorhad: tijdens het gebruik of pas bij de onthulling.</li>
+    </ul>
+    <a class="doc" href="media/docs/s3-plan-van-aanpak-olvg.pdf" target="_blank" rel="noopener"><span>PDF</span>Open het plan van aanpak</a>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-olvg-team.jpg" alt="Ik met vier medewerkers van de afdeling Sterilisatie in werkkleding voor de sterilisatoren" loading="lazy">
+      <figcaption>Met de medewerkers van de afdeling Sterilisatie.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-olvg-ali.jpg" alt="Ik in werkkleding met mijn laptop tussen de karren met instrumentennetten" loading="lazy">
+      <figcaption>Klaar om te testen, in de werkkleding van de afdeling.</figcaption>
+    </figure>
+  </div>
+  <div class="pair">
+    <figure>
+      <video class="frame" src="media/s3-olvg-test.mp4" poster="media/s3-olvg-test-poster.jpg" controls muted playsinline preload="metadata" aria-label="Ik help een medewerker bij de spiegel: ze steekt haar handen omhoog"></video>
+      <figcaption>Ik help een medewerker. Ze steekt haar handen omhoog, net als bij een aanhouding.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-olvg-app.jpg" alt="Mijn laptop op de werkplek met de uitslag van de app: Naar een date in een wapperende bergjas" loading="lazy">
+      <figcaption>De app op de werkplek, met de uitslag van een medewerker.</figcaption>
+    </figure>
+  </div>
+  <figure style="max-width:560px;margin-left:auto;margin-right:auto">
+    <img class="frame" src="media/s3-olvg-afdeling.jpg" alt="De werkruimte van de afdeling Sterilisatie met sterilisatoren en karren" loading="lazy">
+    <figcaption>De werkruimte van de afdeling, waar ik testte.</figcaption>
+  </figure>
+  <div class="prose">
+    <h3>Resultaten</h3>
+    <p>Een medewerker vond de app heel grappig. Daarom ging ze steeds door: nog een foto, nog een vraag. Pas op het laatst, bij het dossier, had ze door dat ik al die tijd informatie uit haar aan het zuigen was. Dat vond ik het leukste moment van de test. Op een speelse manier had ik veel informatie gekregen, zonder dat ze het doorhad. Precies dat wil Fashion Police laten zien.</p>
+    <p>Ik testte met zeven medewerkers. Dit zag ik:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Wat ik zag</th><th>Uitkomst (7 deelnemers)</th></tr></thead>
+      <tbody>
+        <tr><td>Duidelijk hoe het werkt</td><td>7 van 7, zonder hulp</td></tr>
+        <tr><td>Antwoord op &ldquo;Waarom ben je hier?&rdquo; en QR-code gescand</td><td>7 van 7</td></tr>
+        <tr><td>Instagram ingevuld</td><td>4 van 7 (&eacute;&eacute;n na twijfel), 3 niet</td></tr>
+        <tr><td>Wanneer merkten ze de trucs?</td><td>4 pas bij de onthulling, 3 tijdens het gebruik</td></tr>
+        <tr><td>Reactie op de onthulling</td><td>3 schrokken, 2 verrast, 1 boos, 1 lachte</td></tr>
+        <tr><td>Drukte op &ldquo;Wis mijn gegevens&rdquo;</td><td>3 van 7</td></tr>
+        <tr><td>Reactie op de sirene</td><td>3 lachten, 2 schrokken, 1 ge&iuml;rriteerd, 1 geen reactie</td></tr>
+        <tr><td>Lijkt op mijn eerdere werkdashboard</td><td>5 nee, 2 een beetje</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Wat deelnemers zeiden:</p>
+    <blockquote>&ldquo;Ik werd boos, omdat ik dacht dat al mijn gegevens op straat lagen.&rdquo;</blockquote>
+    <blockquote>&ldquo;Nee, ik doe niet meer mee. Hij weet te veel.&rdquo;</blockquote>
+    <blockquote>&ldquo;Ik vind het een goed initiatief om te laten zien dat informatie verzamelen zo makkelijk is.&rdquo;</blockquote>
+    <h3>Wat dit vertelt</h3>
+    <ul>
+      <li><strong>De spiegel is duidelijk zonder uitleg.</strong> De handvormen, de stip en &ldquo;Hold your hands up&rdquo; werken: niemand had hulp nodig.</li>
+      <li><strong>De onschuldige vraag werkt, Instagram is de grens.</strong> Iedereen vertelde waarom hij er was, maar drie mensen gaven hun Instagram niet.</li>
+      <li><strong>De onthulling raakt mensen.</strong> Zes van de zeven reageerden sterk, en drie wisten hun gegevens. Precies wat ons provocatype wil.</li>
+      <li><strong>Bekendheid geeft vertrouwen.</strong> Van de vier collega&rsquo;s die met mijn eerdere dashboard werken, gaven er drie hun Instagram. Van de drie anderen maar &eacute;&eacute;n. Een kleine groep, maar het past bij wat Fashion Police laat zien: wie je vertrouwt, geef je makkelijker iets.</li>
+      <li><strong>Het duurt te lang voor een werkplek.</strong> E&eacute;n deelnemer zuchtte bij de laatste foto&rsquo;s: &ldquo;Het duurde mij iets te lang.&rdquo; Eerder testten we op plekken waar mensen kwamen om te testen en er de tijd voor namen. Nu kwam ik tussen het werk door, en dat was juist goed: zo zag ik dat drie minuten voor vier foto&rsquo;s te lang is.</li>
+    </ul>
+    <a class="doc" href="media/docs/s3-resultaten-olvg.pdf" target="_blank" rel="noopener"><span>PDF</span>Open de resultaten en de ingevulde observatieformulieren</a>
+  </div>
+</section>
+
+<!-- ============ S3 SAMENWERKEN ============ -->
+<section class="section" id="s3-samenwerken">
+  <h2>8. Samenwerken als er iets misgaat</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Samenwerken</span><span>Communiceren</span><span>Persoonlijk leiderschap</span></p>
+  <div class="prose">
+    <p><strong>Een misverstand in het team.</strong> Een groepsgenoot had een bericht verkeerd gelezen en dacht dat de afspraak online was. Daardoor was ze niet fysiek aanwezig. In plaats van boos te worden belde ik haar via Teams, zodat ze toch mee kon doen. Achteraf sprak ik met haar af hoe het de volgende keer beter kan: afspraken zijn voortaan fysiek, tenzij anders afgesproken.</p>
+    <p><strong>De opdrachtgever herinneren.</strong> Yuri had mijn bericht over een afspraak over het hoofd gezien. Ik ben niet iemand die stil blijft als ik iets nodig heb. Ik herinnerde hem op een professionele manier en stelde meteen een tijd voor, zodat de afspraak er toch kwam.</p>
+  </div>
+  <div class="pair">
+    <figure>
+      <img class="frame" src="media/s3-chat-misverstand.png" alt="Chat met een groepsgenoot die sorry zegt omdat ze niet op locatie was, en mijn rustige reactie" loading="lazy">
+      <figcaption>Een misverstand: geen stress, wel een afspraak voor de volgende keer.</figcaption>
+    </figure>
+    <figure>
+      <img class="frame" src="media/s3-chat-opdrachtgever.png" alt="Teams-gesprek waarin ik de opdrachtgever herinner aan mijn bericht en een tijd voorstel" loading="lazy">
+      <figcaption>De opdrachtgever professioneel herinnerd, met een voorstel voor een tijd.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ S3 INITIATIEVEN ============ -->
+<section class="section" id="s3-initiatieven">
+  <h2>9. Het team aansturen en initiatief nemen</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Persoonlijk leiderschap</span><span>Initiatief nemen</span></p>
+  <div class="prose">
+    <h3>Hoe ik het team aanstuurde</h3>
+    <ul>
+      <li><strong>Taken verdelen.</strong> Ik vertelde mijn teamgenoten wat ze gingen doen. Zo wist iedereen waar hij aan werkte en deden we geen dubbel werk.</li>
+      <li><strong>Sprint reviews voorbereiden.</strong> Alle sprint reviews met de opdrachtgever heb ik voorbereid: wat we laten zien, in welke volgorde en welke vragen we aan Yuri stellen. Zo haalden we bij elke review zoveel mogelijk feedback op.</li>
+      <li><strong>Vertrouwen van het team.</strong> In het begin stuurde ik vooral aan. Na een tijdje kwamen mijn teamgenoten uit zichzelf naar mij toe met vragen en idee&euml;n. Dat voelde goed, omdat ik merkte dat ze erop vertrouwden dat ik wist hoe het moest.</li>
+    </ul>
+    <p>Dat vertrouwen zie ik als de belangrijkste stap van deze sprint. Aansturen gaat niet alleen over zeggen wat iemand moet doen. Het gaat erom dat het team zelf bij je komt, omdat ze weten dat je overzicht hebt.</p>
+    <h3>Initiatieven die ik zelf nam</h3>
+    <p>Daarnaast wachtte ik niet tot iemand me een taak gaf. Zag ik een kans om het project beter te maken, dan pakte ik die op:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Initiatief</th><th>Waarom</th><th>Wat het opleverde</th></tr></thead>
+      <tbody>
+        <tr><td>Alle sprint reviews met de opdrachtgever voorbereid</td><td>Een goede review levert gerichte feedback op</td><td>Duidelijke verbeterpunten, zoals in de <a href="#s3-sprint-review">sprint review van sprint 3</a></td></tr>
+        <tr><td>Zelf een testlocatie buiten school geregeld bij het OLVG West</td><td>Testen op school vond ik te voorspelbaar</td><td>Een nieuwe doelgroep die elke dag met een dashboard werkt (<a href="#s3-test">hoofdstuk 7</a>)</td></tr>
+        <tr><td>Van de feedback van Yuri en Carla zelf issue stories met acceptatiecriteria gemaakt</td><td>Zo is voor het hele team duidelijk wat er moet gebeuren en wanneer het af is</td><td>Duidelijke stories op het board (<a href="#s3-stories">hoofdstuk 2</a>)</td></tr>
+        <tr><td>Per issue story een apart feedbackformulier gemaakt</td><td>Zo krijg ik gerichte feedback per onderdeel in plaats van een algemene reactie</td><td>Zes formulieren met concrete verbeterpunten (<a href="#s3-peer-feedback">hoofdstuk 5</a>)</td></tr>
+        <tr><td>Elke story gedocumenteerd en een schermopname gemaakt</td><td>Zodat teamgenoten en klasgenoten snel snappen wat ik deed en gericht feedback kunnen geven</td><td>Een document en video per story (<a href="#s3-app">hoofdstuk 3</a>)</td></tr>
+        <tr><td>De tip van Carla over geluid uitgewerkt tot een sirene, tik en klik</td><td>Een aanhouding voel je pas echt met een sirene</td><td>De app is spannender, zonder extra tekst</td></tr>
+        <tr><td>De opdrachtgever herinnerd en meteen een tijd voorgesteld</td><td>Zonder afspraak kon het team niet verder</td><td>De afspraak kwam er toch (<a href="#s3-samenwerken">hoofdstuk 8</a>)</td></tr>
+        <tr><td>Een groepsgenoot via Teams laten meedoen</td><td>Ze was er door een misverstand niet, maar haar inbreng was nodig</td><td>Niemand miste iets, en een nieuwe afspraak (<a href="#s3-samenwerken">hoofdstuk 8</a>)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ S3 LEERDOELEN ============ -->
+<section class="section" id="s3-leerdoelen">
+  <h2>10. Terugblik op mijn leerdoelen van sprint 2</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Reflecteren</span><span>Persoonlijk leiderschap</span></p>
+  <div class="prose">
+    <p>Aan het einde van sprint 2 maakte ik SMART-leerdoelen. Zo staat het ervoor:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Leerdoel</th><th>Wat ik deed</th><th>Gelukt?</th></tr></thead>
+      <tbody>
+        <tr><td>Less is more</td><td>Waar tekst stond, laat de app het nu zien met beeld: handvormen, een stip, een knipperend bord en geluid (<a href="#s3-vergelijking">hoofdstuk 12</a>). Bij het OLVG snapten alle zeven deelnemers zonder hulp hoe het werkt, en een medestudent merkte op dat je nu niets meer hoeft te lezen (<a href="#s3-peer-feedback">hoofdstuk 5</a>).</td><td>Gelukt</td></tr>
+        <tr><td>Testen zonder uitleg</td><td>Bij het OLVG zei ik alleen &ldquo;probeer maar&rdquo; en legde ik pas achteraf uit wat de app deed. De medewerkers kenden mij wel, maar de app niet. Alle zeven deelnemers snapten zonder hulp hoe het werkt.</td><td>Gelukt</td></tr>
+        <tr><td>Meer variatie</td><td>De reacties hangen nu af van je kleding en je antwoorden. Zo kreeg een medewerker: &ldquo;Naar een date in een wapperende bergjas? Die jas schreeuwt regen, niet romantiek.&rdquo;</td><td>Gelukt</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ S3 SPRINT REVIEW ============ -->
+<section class="section" id="s3-sprint-review">
+  <h2>11. Sprint review</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Presenteren</span><span>Feedback vragen en gebruiken</span></p>
+  <div class="prose">
+    <p>Tijdens de sprint review liet ik de nieuwe versie van de app en het dashboard zien aan Yuri, de opdrachtgever. Hij was erg enthousiast en vond vooral het dashboard heel leuk. Wel had hij nog een paar verbeterpunten. Die heb ik meteen vertaald naar vervolgstappen voor sprint 4:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Feedback van Yuri</th><th>Wat ik ermee ga doen</th></tr></thead>
+      <tbody>
+        <tr><td>De handvormen komen niet meer naast het hoofd, maar naast het balkje.</td><td>Ik verplaats de handvormen naar het balkje en test of de gebruiker meteen ziet waar zijn handen moeten.</td></tr>
+        <tr><td>Het balkje mag niet meer zwart zijn.</td><td>Ik kies een kleur die bij de stijl van de app past en goed opvalt.</td></tr>
+        <tr><td>De stip op het hoofd en de lijnen in het camerabeeld moeten kleiner.</td><td>Ik maak ze kleiner, zodat ze minder afleiden maar wel zichtbaar blijven.</td></tr>
+        <tr><td>Onderzoek wat de privacywet (AVG) betekent voor de gegevens op het dashboard.</td><td>Ik zoek uit welke persoonsgegevens er staan en of die nodig zijn, of ze anoniem kunnen, wie het dashboard mag bekijken en hoe lang de gegevens bewaard blijven.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Het AVG-punt vind ik het belangrijkste. Het dashboard laat juist zien hoe makkelijk je iemand kunt vinden. Dan moet ik zelf ook laten zien dat ik weet waar de grens ligt.</p>
+    <a class="doc" href="media/docs/s3-sprint-review-3-notulen.pdf" target="_blank" rel="noopener"><span>PDF</span>Open de notulen van de sprint review</a>
+  </div>
+</section>
+
+<!-- ============ S3 VERGELIJKING ============ -->
+<section class="section" id="s3-vergelijking">
+  <h2>12. Wat er beter is dan in sprint 2</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Itereren</span><span>Analyseren</span></p>
+  <div class="prose">
+    <p>In sprint 2 werkte de app al, maar bezoekers moesten veel lezen en het dashboard voelde als een website. Dit is er veranderd, en waarom het nu beter is:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Onderdeel</th><th>Sprint 2</th><th>Sprint 3</th><th>Waarom beter</th></tr></thead>
+      <tbody>
+        <tr><td>Uitleg</td><td>Een checklist met drie vinkjes</td><td>Handvormen en een stip die groen worden</td><td>Je ziet wat je moet doen, je hoeft niets te lezen. Less is more.</td></tr>
+        <tr><td>Hoofd</td><td>Zwart vak met &ldquo;Hoofd hier&rdquo;</td><td>Een stip op je hoofd: rood buiten het vak, groen erin</td><td>Je ziet meteen waar je hoofd is en of het goed staat.</td></tr>
+        <tr><td>Aanhouding</td><td>Alleen de stijl van een proces-verbaal</td><td>&ldquo;HOLD YOUR HANDS UP&rdquo;, sirene en zwaailicht</td><td>Het voelt echt als een aanhouding. Dat maakt de ervaring spannender.</td></tr>
+        <tr><td>Beeld</td><td>Heel wazig</td><td>Bijna scherp, alleen je gezicht is onherkenbaar</td><td>Je ziet je outfit goed, terwijl je privacy blijft.</td></tr>
+        <tr><td>Geluid</td><td>Geen</td><td>Tik, klik, sirene</td><td>Je merkt zonder te kijken wat er gebeurt.</td></tr>
+        <tr><td>Nieuwe bezoeker</td><td>Bleef soms op de foto van de vorige</td><td>Begint altijd bij foto 1</td><td>Iedere bezoeker krijgt de hele ervaring.</td></tr>
+        <tr><td>Dashboard</td><td>Een pagina met teksten, als een website</td><td>Een kaart, tegels met grote getallen en gekoppelde profielen</td><td>Het voelt als een bewakingsapp en laat in &eacute;&eacute;n klik zien hoe makkelijk je te vinden bent.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ S3 GELEERD ============ -->
+<section class="section" id="s3-geleerd">
+  <h2>13. Wat ik heb geleerd</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Reflecteren</span></p>
+  <div class="prose">
+    <ul>
+      <li><strong>Beeld werkt beter dan tekst.</strong> Een handvorm of een groene stip legt sneller uit wat je moet doen dan een zin.</li>
+      <li><strong>Koppelen maakt data gevaarlijk.</strong> Losse gegevens zeggen weinig, maar samen wijzen ze naar &eacute;&eacute;n persoon. Dat liet het dashboard me zelf zien.</li>
+      <li><strong>Buiten school testen levert iets nieuws op.</strong> Mensen die zelf elke dag met een werkdashboard werken, kijken anders naar een dashboard over henzelf. Vijf van de zeven vonden het totaal niet lijken op hun werkdashboard, en wie mij kende gaf makkelijker gegevens weg.</li>
+      <li><strong>De plek bepaalt hoe lang een test mag duren.</strong> Tussen het werk door is drie minuten voor vier foto&rsquo;s te lang. Dat had ik op school nooit gemerkt.</li>
+      <li><strong>Een document per story helpt anderen.</strong> Met een probleem, de oplossing, screenshots en acceptatiecriteria kan iedereen snel snappen wat ik deed en gerichte feedback geven.</li>
+      <li><strong>Rustig blijven werkt beter.</strong> Bij een misverstand helpt een snelle oplossing en een afspraak voor de volgende keer meer dan boos worden.</li>
+      <li><strong>Spelen werkt beter dan vragen.</strong> Zolang iets grappig is, geven mensen zonder nadenken informatie weg. Dat zag ik bij het OLVG gebeuren.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ S3 VOLGENDE KEER ============ -->
+<section class="section" id="s3-volgende-keer">
+  <h2>14. Wat ik volgende keer ga doen</h2>
+  <p class="comp" aria-label="Competenties en methodes"><span>Reflecteren</span><span>Persoonlijk leiderschap</span></p>
+  <div class="prose">
+    <p>Uit de test bij het OLVG en de sprint review haal ik twee nieuwe leerdoelen voor sprint 4:</p>
+    <ul>
+      <li><strong>De ervaring korter maken.</strong> In sprint 4 maak ik de spiegel korter: van ongeveer drie minuten met vier foto&rsquo;s naar maximaal twee minuten, bijvoorbeeld met drie foto&rsquo;s en een korter aftellen. Bij de volgende test meet ik per deelnemer de tijd. Het is gelukt als minstens 80% binnen twee minuten klaar is en niemand zegt dat het te lang duurt.</li>
+      <li><strong>Deelnemers na de test geruststellen.</strong> Sommige deelnemers schrokken of werden boos bij de onthulling, en &eacute;&eacute;n stopte zelfs. Ze gingen daarna met stress weer aan het werk, en maar bij drie van de zeven ontstond een gesprek. Bij de volgende test neem ik na elke deelnemer even de tijd: ik leg uit dat het een provocatype is, laat zien dat de gegevens gewist zijn en vraag hoe het met ze gaat. Op het observatieformulier zet ik een vakje &ldquo;Gerustgesteld&rdquo;. Het is gelukt als iedereen rustig weer verdergaat.</li>
+    </ul>
+    <h3>Wat ik volgende sprint doe met de feedback</h3>
+    <p>Uit de <a href="#s3-peer-feedback">peer feedback van medestudenten</a> en de <a href="#s3-sprint-review">sprint review met Yuri</a> haal ik deze taken voor sprint 4. Ik zet ze als issue stories op het board:</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Wat ik ga doen</th><th>Waar het vandaan komt</th></tr></thead>
+      <tbody>
+        <tr><td>De handvormen op een vaste plek naast het balkje zetten</td><td>Medestudent (#15) &eacute;n Yuri</td></tr>
+        <tr><td>De stip kleiner maken</td><td>Medestudent (#16) &eacute;n Yuri</td></tr>
+        <tr><td>Het bord &ldquo;HOLD YOUR HANDS UP&rdquo; kleiner maken</td><td>Medestudent (#18)</td></tr>
+        <tr><td>De stijl van het dashboard gelijktrekken met de app</td><td>Medestudent (#13)</td></tr>
+        <tr><td>Op het dashboard andere bezoekers alleen anoniem laten zien</td><td>Medestudent (#20)</td></tr>
+        <tr><td>Het balkje een andere kleur geven</td><td>Yuri</td></tr>
+        <tr><td>Uitzoeken wat de AVG betekent voor het dashboard</td><td>Yuri</td></tr>
+        <tr><td>Het minder wazige beeld laten zoals het is</td><td>Medestudent (#17): &ldquo;zo is het top&rdquo;</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p>Na deze aanpassingen vraag ik dezelfde medestudenten opnieuw om feedback, met hetzelfde formulier. Zo zie ik of het cijfer omhoog gaat.</p>
+  </div>
+</section>
+
+<!-- ============ SPRINT 4 ============ -->
+<div class="sprint-head sprint-empty" id="sprint-4">
+  <p class="sprint-label">Sprint 4</p>
+  <p class="muted">Hier komt de DevLog van sprint 4.</p>
+</div>
+
 
 </main>
 
